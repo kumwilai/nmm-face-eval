@@ -82,11 +82,11 @@ const PROMPTS = {
   "aqvjqderzzpxwdcc": "คุณกำลังกินอะไร",
   "avagzpeygrtpvrrh": "เธอไม่อยู่บ้าน",
   "beajppynjcjvkcmz": "ถ้าเหนื่อยก็พักนะ",
-  "btubvbserawvypvz": "ไม่ใช่แค่พ่อที่มา",
+  "btubvbserawvypvz": "เธอชนะแน่นอน",
   "cakrpmcvfhzvgcnh": "พี่ชายฉันขี่จักรยาน",
   "dydmgbszzafbhgpc": "ใครโทรหาคุณ",
   "edfzfyntkhdmggja": "ฉันกินข้าวทุกวัน",
-  "evvhfdbncgzqdvpn": "ไม่ว่ายังไง ฉันก็จะช่วย",
+  "evvhfdbncgzqdvpn": "เธอทำให้ฉันยิ้มได้เสมอ",
   "ewbpvewrrmdngtct": "แม่กำลังทำกับข้าว",
   "grvwgdrhguyperku": "เธอพร้อมไหม",
   "hucfwupvxcnbbefe": "คุณชอบชาไหม",
@@ -97,12 +97,12 @@ const PROMPTS = {
   "qdbvhyectexqpjkf": "พวกเราไม่หิว",
   "qkvkucwvkqxgkeuu": "คุณหิวไหม",
   "ruehmzruqxxdhnvt": "ถ้าฝนตก ฉันจะอยู่บ้าน",
-  "sfwbcbvtjbybzuzu": "ไม่ว่าใครโทรมา ฉันก็รับ",
+  "sfwbcbvtjbybzuzu": "ทุกคนรู้ว่าพ่อชอบกาแฟ",
   "xqkzteffpenqqtqm": "ถ้าว่าง โทรหาฉันนะ",
   "yewbatkqbzneuzav": "คุณหัวเราะทำไม",
   "ymcftyeatsakqpqg": "คุณว่ายน้ำเป็นไหม",
   "yyvyavdfxjmtnhec": "ถ้าร้อนก็เปิดหน้าต่าง",
-  "zqexzfkvcmnxzjqt": "ไม่ใช่แค่ฉัน ทุกคนก็รู้"
+  "zqexzfkvcmnxzjqt": "มิน่าล่ะ คุณถึงเหนื่อย"
 };
 const PRACTICE = [
   [
