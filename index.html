@@ -4,80 +4,77 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src 'self'; img-src data:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="theme-color" content="#f8f6ff">
-<link rel="icon" href="data:,">
-<title>เลือกหน้าที่ใช่</title>
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f3ff">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src 'self'; img-src data:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>สีหน้าเข้ากันไหม</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="config.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <main>
-<section id="intro" class="sheet" aria-labelledby="title">
-<svg class="art" viewBox="0 0 180 105" aria-hidden="true" fill="none" stroke="#211d38" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round">
-<g transform="rotate(-13 65 56)"><rect x="31" y="17" width="65" height="79" rx="14" fill="#211d38"/><rect x="31" y="13" width="65" height="79" rx="14" fill="#ffd86e"/><path d="M47 69L62 35h3l14 34m-25-12h19" stroke-width="7"/></g>
-<g transform="rotate(13 120 55)"><rect x="87" y="15" width="64" height="79" rx="14" fill="#211d38"/><rect x="87" y="11" width="64" height="79" rx="14" fill="#c6b6ff"/><path d="M108 34h12c16 0 16 16 0 16h-12 13c17 0 17 17 0 17h-13Z" stroke-width="7"/></g>
-<path d="M14 6q1 13 12 14-11 1-12 14Q13 21 2 20 13 19 14 6Z" fill="#b9e6cf"/><path d="M166 65q1 13 12 14-11 1-12 14-1-13-12-14 11-1 12-14Z" fill="#ffda68"/>
+<section class="paper" id="intro" aria-labelledby="title">
+<svg class="art" viewBox="0 0 158 86" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g transform="rotate(9 94 39)"><path d="M69 10h51q12 0 12 12v23q0 12-12 12h-4v13l-17-13H69q-12 0-12-12V22q0-12 12-12Z" fill="#c3afff"/><path d="M85 27h30m-21 12h16"/></g>
+<g transform="rotate(-9 61 44)"><rect x="29" y="18" width="59" height="59" rx="21" fill="currentColor"/><rect x="29" y="14" width="59" height="59" rx="21" fill="#ffda79"/><path d="M46 36v5m22-5v5" stroke-width="5"/><path d="M46 52q11 11 23 0"/></g>
+<path d="M16 8q1 10 10 12Q17 21 16 32 14 21 6 20 15 18 16 8Z" fill="#88dfca"/><path d="m136 60 5-4m-4 12 8 2M24 61l-10 4"/>
 </svg>
-<h1 id="title">เลือกหน้าที่ใช่</h1>
-<div class="badge">ฝึก 1 รอบ <span class="dot"></span> เล่นจริง 24 รอบ <span class="dot"></span> 8–10 นาที</div>
-<p class="lead">อ่านประโยค แล้วแตะใบหน้า A หรือ B ที่เข้ากับความหมายมากกว่า ถ้าใกล้เคียงกัน เลือก <b>“พอ ๆ กัน”</b></p>
+<h1 id="title">สีหน้าเข้ากันไหม</h1>
+<div class="badge">32 ข้อ <span>•</span> ประมาณ 8 นาที</div>
+<p class="lead">อ่านประโยคภาษาไทย ดูคลิปใบหน้าที่สร้างด้วย AI แล้วเลือกว่าสีหน้านั้น <strong>เหมาะ</strong> หรือ <strong>ไม่เหมาะ</strong> กับประโยค</p>
 <form id="entry" autocomplete="off">
 <div class="fields">
-<label>รหัสผู้เข้าร่วม<input id="participant" required placeholder="เช่น P01" maxlength="3" autocapitalize="characters" spellcheck="false" aria-describedby="warning"></label>
+<label>รหัสผู้เข้าร่วม<input id="participant" maxlength="3" required placeholder="เช่น P01" autocapitalize="characters" spellcheck="false" aria-describedby="warning"></label>
 <label>รหัสการศึกษา<input id="study" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="warning"></label>
 </div>
-<label class="years" for="years">ประสบการณ์ล่ามภาษามือ (ไม่บังคับ)
+<label>ประสบการณ์ล่ามภาษามือ <span class="soft">(ไม่บังคับ)</span>
 <select id="years"><option value="">ไม่ระบุ</option><option value="0">น้อยกว่า 1 ปี</option></select></label>
 <p id="warning" role="alert"></p>
-<button id="start" type="submit" class="main">เริ่มรอบฝึก <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button id="start" class="primary" type="submit">เริ่มทำแบบประเมิน <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
 </form>
-<p class="small note">ใช้รหัสที่ผู้จัดให้เท่านั้น ไม่ต้องระบุชื่อ เริ่มเมื่อให้ความยินยอมแล้ว<br>
-เมื่อครบ 24 รอบ เกมจะส่งคำตอบและเวลาตอบไปยัง Google Sheets ของผู้จัดโดยอัตโนมัติ พร้อมบันทึกเวลาที่รับข้อมูล</p>
-<p class="small">ใบหน้าสร้างด้วย AI · คลิปไม่มีเสียง · พักหรือหยุดได้ทุกเมื่อ</p>
+<p class="note">เริ่มเมื่อให้ความยินยอมกับผู้จัดแล้ว ระบบจะตรวจรหัสทั้งสองเมื่อเริ่ม<br>เมื่อตอบครบ ระบบจะส่งคำตอบ เวลาตอบ และข้อมูลที่ระบุไปยัง Google Sheets ของผู้จัดโดยอัตโนมัติ</p>
+<p class="note">คลิปไม่มีเสียง · ดูซ้ำ พัก หรือหยุดได้ทุกเมื่อ · ไม่มีคะแนน</p>
 </section>
 
-<section id="play" hidden aria-label="รอบเกม">
-<div class="bar"><div class="brand"><span class="mini" aria-hidden="true">✦</span>AI-generated face</div>
-<div class="progress"><span id="count"></span><progress id="progress" max="24" value="0" aria-label="รอบปัจจุบัน"></progress></div>
-<div class="actions"><button class="quit" id="quit">หยุดเล่น</button>
-<button id="pause"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>พัก</button></div></div>
+<section id="play" hidden aria-label="แบบประเมิน">
+<header>
+<button class="text" id="quit">หยุดทำ</button>
+<div class="meter"><span id="count"></span><progress id="progress" max="32" value="0" aria-label="ความคืบหน้า"></progress></div>
+<button id="pause" class="minor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>พัก</button>
+</header>
 <h2 id="prompt" aria-live="polite" aria-atomic="true"></h2>
-<div class="pair">
-<button id="A" class="face" aria-label="เลือกใบหน้า A" disabled>
-<video id="vA" muted playsinline loop preload="auto" disablepictureinpicture aria-label="A · AI-generated face"></video><span class="choose">เลือก <b class="letter">A</b></span></button>
-<button id="B" class="face" aria-label="เลือกใบหน้า B" disabled>
-<video id="vB" muted playsinline loop preload="auto" disablepictureinpicture aria-label="B · AI-generated face"></video><span class="choose">เลือก <b class="letter">B</b></span></button>
+<div class="stage">
+<video muted playsinline loop preload="auto" disablepictureinpicture id="movie" aria-label="คลิปใบหน้าที่สร้างด้วย AI ไม่มีเสียง"></video>
 </div>
-<div class="responses">
-<button id="replay" disabled>▶ เล่นอีกครั้ง</button>
-<button id="same" disabled>พอ ๆ กัน</button>
+<div class="controls">
+<button class="minor" id="replay" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 1 7m-1-7V3m0 7h7"/></svg>เล่นอีกครั้ง</button>
+<span id="hint" role="status"></span>
 </div>
-<div role="status" id="hint"></div>
+<h2 id="question">สีหน้านี้เหมาะกับประโยคนี้ไหม</h2>
+<div class="responses" role="group" aria-labelledby="question">
+<button id="yes" disabled>เหมาะ</button>
+<button id="no" disabled>ไม่เหมาะ</button>
+</div>
 </section>
 
-<section id="end" class="sheet" hidden aria-labelledby="thanks">
-<svg class="art" viewBox="0 0 180 105" aria-hidden="true" stroke="#211d38" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
-<path d="M90 93C18 46 62 1 90 32c28-31 72 14 0 61Z" fill="#ffce63"/><path d="m29 22 9 9m-24 9 14 6m123-24-9 9m24 9-14 6M78 13 74 5m27 8 4-8"/><path d="M34 67q1 11 11 12-10 1-11 12Q33 80 23 79q10-1 11-12Zm110-5q1 11 11 12-10 1-11 12-1-11-11-12 10-1 11-12Z" fill="#bda8ff"/>
-</svg>
-<h2 id="thanks">ขอบคุณที่เล่นด้วยกัน!</h2>
-<div id="total" class="badge"></div>
-<p>เก็บรหัสนี้ไว้กับตัว หากต้องการถอนข้อมูล</p><output id="code"></output>
-<p role="status" id="saved"></p>
-<button id="retry" class="main" hidden>ลองส่งอีกครั้ง</button>
-<button id="download"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>ดาวน์โหลดคำตอบ CSV</button>
-<p class="small" id="backup">หากส่งไม่สำเร็จ ให้เก็บไฟล์ CSV แล้วติดต่อผู้จัดทางช่องทางส่วนตัว</p>
-<button class="quit" id="clear">ลบคำตอบในหน้านี้</button>
+<section class="paper" id="end" hidden aria-labelledby="thanks">
+<svg class="art" viewBox="0 0 158 86" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3" aria-hidden="true"><path fill="#ffda79" d="M79 78C60 64 20 45 38 19 49 4 70 10 79 23 89 10 109 4 120 19 138 45 100 64 79 78Z"/><path d="m20 16 6 5m-10 9 8 1m110-10 6-5m-5 15 8-1"/></svg>
+<h1 id="thanks">ขอบคุณที่ร่วมประเมิน</h1>
+<div class="badge">ครบ 32 ข้อแล้ว <span>•</span> <b id="code"></b></div>
+<p id="saved" role="status"></p>
+<button id="retry" class="primary" hidden>ลองส่งอีกครั้ง</button>
+<button id="download" hidden>ดาวน์โหลดคำตอบสำรอง CSV</button>
+<p class="note">เก็บรหัสผู้เข้าร่วมไว้ หากต้องการถอนข้อมูลให้ติดต่อผู้จัดตามเอกสารชี้แจง</p>
+<button id="clear" class="text">ล้างข้อมูลในหน้านี้และออก</button>
 </section>
-<noscript>โปรดเปิดใช้งาน JavaScript เพื่อเล่นเกม</noscript>
-</main>
-
 <dialog id="cover" aria-labelledby="state" aria-describedby="message">
-<div class="sheet"><h2 id="state"></h2><p id="message"></p>
-<button class="main" id="resume">เล่นต่อ</button>
-<button class="quit" id="exit">หยุดและลบคำตอบ</button>
-</div></dialog>
+<h2 id="state"></h2><p id="message"></p>
+<button id="resume" class="primary">ทำต่อ</button>
+<button id="exit" class="text">หยุดทำ</button>
+</dialog>
+<noscript>กรุณาเปิด JavaScript เพื่อดูคลิปและตอบแบบประเมิน</noscript>
+</main>
 </body>
 </html>
