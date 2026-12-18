@@ -92,3 +92,18 @@ dialog .text,#end button {margin-top:14px}
   .controls {gap:6px}
 }
 @media (prefers-reduced-motion:reduce) {button {transition:none}}
+#question {line-height:1.4}
+#question span {display:block;font-size:.82em;font-weight:400;color:var(--muted)}
+#practiceNote {width:min(92vw,560px);max-width:560px}
+#practiceNote p {font-size:20px;margin-top:0;text-wrap:balance}
+#intro .badge {font-size:clamp(14px,3.9vw,16px);padding-inline:12px}
+#intro strong {padding-inline:.15em}
+@media (max-width:600px) {
+  #question {font-size:clamp(17px,4.9vw,20px)}
+  #play {gap:7px}
+  .stage {width:min(97%,max(205px,(100svh - 344px)*.878))}
+  .controls {gap:7px}
+  header {gap:5px}
+  .meter {font-size:14px;gap:5px}
+  .minor,.text {padding-inline:8px}
+}
