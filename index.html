@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#f6f3ff">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src 'self'; img-src data:; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:,">
-<title>ท่าหัวและคิ้วถูกไหม</title>
+<title>ใบหน้าไหนเข้ากับประโยค</title>
 <link rel="stylesheet" href="style.css">
 <script defer src="config.js"></script>
 <script defer src="clips.js"></script>
@@ -22,48 +22,80 @@
 <g transform="rotate(-9 61 44)"><rect x="29" y="18" width="59" height="59" rx="21" fill="currentColor"/><rect x="29" y="14" width="59" height="59" rx="21" fill="#ffda79"/><path d="M46 36v5m22-5v5" stroke-width="5"/><path d="M46 52q11 11 23 0"/></g>
 <path d="M16 8q1 10 10 12Q17 21 16 32 14 21 6 20 15 18 16 8Z" fill="#88dfca"/><path d="m136 60 5-4m-4 12 8 2M24 61l-10 4"/>
 </svg>
-<h1 id="title">ท่าหัวและคิ้วถูกไหม</h1>
-<div class="badge">ฝึก 2 ข้อ · ตอบ 24 ข้อ · ประมาณ 5 นาที</div>
-<p class="lead">อ่านประโยคแล้วดูคลิปใบหน้า AI เลือกว่า<strong>ท่าหัวและคิ้ว</strong>ถูกต้องกับประโยคไหม ไม่ต้องสนใจมือหรือรูปปาก</p>
+<h1 id="title">ใบหน้าไหนเข้ากับประโยค</h1>
+<div class="badge">ฝึก 2 ข้อ · ตอบ 32 ข้อ · ประมาณ 10 นาที</div>
+<p class="lead">อ่านประโยคภาษาไทย ดูใบหน้า AI สองคลิปที่ต่างกันเฉพาะท่าหัวหรือคิ้ว แล้วเลือกใบหน้าที่เข้ากับความหมายของประโยคมากกว่า</p>
 <form id="entry" autocomplete="off">
 <div class="fields">
-<label>รหัสผู้เข้าร่วม<input id="participant" maxlength="3" required placeholder="เช่น P01" autocapitalize="characters" spellcheck="false" aria-describedby="warning"></label>
+<label>รหัสผู้เข้าร่วม<input id="participant" maxlength="3" required placeholder="เช่น P02" autocapitalize="characters" spellcheck="false" aria-describedby="warning"></label>
 <label>รหัสการศึกษา<input id="study" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="warning"></label>
 </div>
 <label>ประสบการณ์ล่ามภาษามือ <span class="soft">(ไม่บังคับ)</span>
 <select id="years"><option value="">ไม่ระบุ</option><option value="0">น้อยกว่า 1 ปี</option></select></label>
 <p id="warning" role="alert"></p>
-<button id="start" class="primary" type="submit">เริ่มฝึก <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+<button id="start" class="primary" type="submit">อ่านวิธีทำ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
 </form>
-<p class="note">เริ่มเมื่อให้ความยินยอมกับผู้จัดแล้ว ระบบจะตรวจรหัสทั้งสองเมื่อเริ่ม<br>เมื่อตอบครบ ระบบจะส่งคำตอบ 24 ข้อ เวลาตอบ และข้อมูลที่ระบุไปยัง Google Sheets ของผู้จัดโดยอัตโนมัติ</p>
+<p class="note">เริ่มเมื่อให้ความยินยอมกับผู้จัดแล้ว ระบบจะตรวจรหัสทั้งสองเมื่อเริ่ม<br>เมื่อตอบครบ ระบบจะส่งคำตอบ 32 ข้อ เวลาตอบ และข้อมูลที่ระบุไปยัง Google Sheets ของผู้จัดโดยอัตโนมัติ</p>
 <p class="note">มีคำอธิบายหลังตอบเฉพาะข้อฝึก ไม่นับคำตอบตอนฝึก<br>คลิปไม่มีเสียง ดูซ้ำ พัก หรือหยุดได้ทุกเมื่อ</p>
+</section>
+
+<section class="paper wide" id="howto" hidden aria-labelledby="howtoTitle">
+<h1 id="howtoTitle">วิธีทำ</h1>
+<p>แต่ละข้อมีประโยคภาษาไทย 1 ประโยค และคลิปใบหน้าที่สร้างด้วย AI 2 คลิป เล่นพร้อมกันทางซ้ายและขวา</p>
+<p>สองคลิปเป็นใบหน้าเดียวกันและเหมือนกันทุกอย่าง ต่างกันเพียงอย่างเดียว คือ <strong>การส่ายหน้า</strong> หรือ <strong>การยกคิ้ว</strong> ใต้คลิปจะบอกว่าข้อนั้นต่างกันที่อะไร</p>
+<p>โปรดเลือกใบหน้าที่ท่าหัวหรือคิ้วเข้ากับความหมายของประโยคมากกว่า</p>
+<div class="focusbox">
+<p><strong>ดูเฉพาะ</strong> คิ้ว · การส่ายหน้าหรือพยักหน้า</p>
+<p><strong>ไม่ต้องดู</strong> แววตาและการมอง · รูปปาก · มือ · สีหน้าหรืออารมณ์ส่วนอื่น</p>
+<p class="soft">ใบหน้านี้ไม่มีมือ ไม่ขยับปาก และไม่แสดงอารมณ์ ทั้งสองคลิปเหมือนกันในส่วนนี้ จึงไม่ต้องนำมาตัดสิน</p>
+</div>
+<p>บางข้อ ใบหน้าที่ขยับจะเข้ากับประโยคมากกว่า บางข้อ ใบหน้าที่นิ่งจะเข้ากับประโยคมากกว่า</p>
+<p>ไม่มีคำตอบถูกหรือผิด เราอยากรู้ความเห็นของคุณในฐานะล่ามภาษามือไทย ถ้าไม่แน่ใจ ให้เลือกใบหน้าที่ใกล้เคียงกว่า</p>
+<p>คลิปยาว 3 วินาที ไม่มีเสียง เล่นวนซ้ำ ปุ่มตอบจะกดได้เมื่อคลิปเล่นครบหนึ่งรอบ</p>
+<p>แนะนำให้ใช้คอมพิวเตอร์หรือแท็บเล็ต ถ้าใช้โทรศัพท์ โปรดหมุนเป็นแนวนอน</p>
+<button id="understood" class="primary">เข้าใจแล้ว</button>
+</section>
+
+<section class="paper" id="quiz" hidden aria-labelledby="quizQuestion">
+<p class="lead">ก่อนเริ่ม ตอบคำถามนี้หนึ่งข้อ</p>
+<h2 id="quizQuestion">ในแบบประเมินนี้ คุณควรตัดสินจากอะไร</h2>
+<div class="options" id="options" role="group" aria-labelledby="quizQuestion">
+<button data-option="a">ก. สีหน้าทั้งหมดรวมกัน</button>
+<button data-option="b">ข. แววตาและการมอง</button>
+<button data-option="c">ค. คิ้ว และการส่ายหน้าหรือพยักหน้า</button>
+<button data-option="d">ง. รูปปากและมือ</button>
+</div>
+<p id="quizFeedback" role="status"></p>
+<button id="beginPractice" class="primary" hidden>เริ่มฝึก</button>
 </section>
 
 <section id="play" hidden aria-label="แบบประเมิน">
 <header>
 <button class="text" id="quit">หยุดทำ</button>
-<div class="meter"><span id="count"></span><progress id="progress" max="24" value="0" aria-label="ความคืบหน้า"></progress></div>
+<div class="meter"><span id="count"></span><progress id="progress" max="32" value="0" aria-label="ความคืบหน้า"></progress></div>
 <button id="pause" class="minor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg>พัก</button>
 </header>
 <h2 id="prompt" aria-live="polite" aria-atomic="true"></h2>
+<p id="rotate">หมุนโทรศัพท์เป็นแนวนอนเพื่อให้เห็นใบหน้าชัดขึ้น</p>
 <div class="stage">
-<video muted playsinline loop preload="auto" disablepictureinpicture id="movie" aria-label="คลิปใบหน้าที่สร้างด้วย AI ไม่มีเสียง"></video>
+<video muted playsinline loop preload="auto" disablepictureinpicture id="movie" aria-label="คลิปใบหน้าที่สร้างด้วย AI สองคลิป ซ้ายและขวา ไม่มีเสียง"></video>
 </div>
+<p id="caption"></p>
 <div class="controls">
 <button class="minor" id="replay" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 1 7m-1-7V3m0 7h7"/></svg>เล่นอีกครั้ง</button>
 <span id="hint" role="status"></span>
 </div>
-<h2 id="question">ท่าหัวและคิ้วถูกต้องกับประโยคนี้ไหม <span>(ไม่ต้องสนใจว่าไม่มีมือหรือรูปปาก)</span></h2>
+<h2 id="question">ใบหน้าไหนมีท่าหัวหรือคิ้วเข้ากับความหมายของประโยคนี้มากกว่า <span>ดูเฉพาะคิ้วและการส่ายหน้า ไม่ต้องดูแววตา ปาก หรือมือ</span></h2>
 <div class="responses" id="responses" role="group" aria-labelledby="question">
-<button id="yes" disabled>ถูก</button>
-<button id="no" disabled>ไม่ถูก</button>
+<button id="left" disabled>◀ ใบหน้าซ้าย</button>
+<button id="right" disabled>ใบหน้าขวา ▶</button>
 </div>
 </section>
 
 <section class="paper" id="end" hidden aria-labelledby="thanks">
 <svg class="art" viewBox="0 0 158 86" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3" aria-hidden="true"><path fill="#ffda79" d="M79 78C60 64 20 45 38 19 49 4 70 10 79 23 89 10 109 4 120 19 138 45 100 64 79 78Z"/><path d="m20 16 6 5m-10 9 8 1m110-10 6-5m-5 15 8-1"/></svg>
 <h1 id="thanks">ขอบคุณที่ร่วมประเมิน</h1>
-<div class="badge">ครบ 24 ข้อแล้ว <span>•</span> <b id="code"></b></div>
+<div class="badge">ครบ 32 ข้อแล้ว <span>•</span> <b id="code"></b></div>
 <p id="saved" role="status"></p>
 <button id="retry" class="primary" hidden>ลองส่งอีกครั้ง</button>
 <button id="download" hidden>ดาวน์โหลดคำตอบสำรอง CSV</button>
